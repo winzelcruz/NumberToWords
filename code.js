@@ -1,4 +1,4 @@
-function userInputValidation (iNumber) {
+function convertNumberToWords(iNumber) {
     console.log("Input: ", iNumber);
     
     if(iNumber > 0 && iNumber < 1000 && !isNaN(iNumber)) {
@@ -34,4 +34,4 @@ function userInputValidation (iNumber) {
     }
 }
 
-userInputValidation(-42);
+convertNumberToWords(-42);
